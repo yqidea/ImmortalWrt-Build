@@ -1,1 +1,15 @@
+luci
+luci-ssl
 
+kmod-mlx5-core
+kmod-mlx5-core-en
+kmod-ixgbe
+
+irqbalance
+ethtool
+htop
+curl
+wget
+tcpdump
+
+luci-app-attendedsysupgrade
